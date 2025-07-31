@@ -95,6 +95,4 @@ int main()
 	mulCal->m_a = 20;
 	mulCal->m_b = 9;
 	cout << mulCal->getResult() << endl;
-
-
 }

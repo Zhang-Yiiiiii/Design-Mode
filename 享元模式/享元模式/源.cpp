@@ -81,6 +81,4 @@ int main()
 	fa->oper("fa");
 	fb->oper("fb");
 	fc->oper("fc");
-
-
 }

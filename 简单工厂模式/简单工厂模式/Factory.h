@@ -8,8 +8,6 @@ template<typename T>
 class Factory
 {
 public:
-
-
 	static AbstractCaculator<T>& generate(char op)
 	{
 		AbstractCaculator<T>* cal = nullptr;
@@ -26,6 +24,4 @@ public:
 		
 		return *cal;
 	}
-
-	
 };

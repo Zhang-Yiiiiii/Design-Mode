@@ -127,10 +127,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="AbstractCaculator.cpp" />
-    <ClCompile Include="AddCaculator.cpp" />
     <ClCompile Include="main.cpp" />
-    <ClCompile Include="MinusCaculator.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="AbstractCaculator.h" />
